@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница не найдена - КиноОбзор</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Перенаправление через 5 секунд
+        setTimeout(function() {
+            window.location.href = "index.html";
+        }, 5000);
+    </script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>КиноОбзор</h1>
+        </div>
+    </header>
+
+    <main class="error-page">
+        <h2>404 - Страница не найдена</h2>
+        <p>Извините, запрашиваемая страница не существует.</p>
+        <p>Вы будете перенаправлены на <a href="index.html">главную страницу</a> через 5 секунд.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 КиноОбзор. Все права защищены.</p>
+    </footer>
+</body>
+</html>
